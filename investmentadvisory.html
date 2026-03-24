@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>BCD Invest | Bespoke Advisory</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-dim": "#dadada",
+                        "on-secondary-fixed-variant": "#474746",
+                        "on-error": "#ffffff",
+                        "surface-bright": "#f9f9f9",
+                        "on-tertiary": "#ffffff",
+                        "surface-container": "#eeeeee",
+                        "inverse-primary": "#c6c6c6",
+                        "inverse-surface": "#2f3131",
+                        "inverse-on-surface": "#f1f1f1",
+                        "secondary": "#5f5e5e",
+                        "outline-variant": "#cfc4c5",
+                        "on-primary-container": "#848484",
+                        "on-tertiary-container": "#259389",
+                        "error": "#ba1a1a",
+                        "surface-container-high": "#e8e8e8",
+                        "on-surface": "#1a1c1c",
+                        "primary-container": "#1b1b1b",
+                        "on-primary-fixed": "#1b1b1b",
+                        "on-background": "#1a1c1c",
+                        "surface": "#ffffff",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-tertiary-fixed-variant": "#00504a",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed": "#00201d",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary": "#000000",
+                        "on-secondary-container": "#636262",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#00201d",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed": "#91f4e8",
+                        "primary-fixed": "#e2e2e2",
+                        "primary": "#000000",
+                        "outline": "#7e7576",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "tertiary-fixed-dim": "#74d7cc",
+                        "secondary-fixed": "#e5e2e1",
+                        "on-error-container": "#93000a",
+                        "surface-variant": "#e2e2e2",
+                        "surface-tint": "#5e5e5e",
+                        "surface-container-low": "#f3f3f3",
+                        "on-surface-variant": "#4c4546",
+                        "on-primary-fixed-variant": "#474747",
+                        "background": "#ffffff",
+                        "secondary-container": "#e2dfde"
+                    },
+                    fontFamily: {
+                        "headline": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "1.5rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .glass-nav {
+            background-color: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(20px);
+        }
+
+        .text-tension {
+            letter-spacing: -0.05em;
+        }
+
+        .dropdown:hover .dropdown-menu {
+            display: block;
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface antialiased selection:bg-primary selection:text-on-primary">
+    <!-- Top Navigation -->
+    <nav
+        class="fixed top-0 w-full z-50 bg-white/80 dark:bg-black/80 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,0,0,0.04)] dark:shadow-none">
+        <div class="flex justify-between items-center px-16 py-6 max-w-[1440px] mx-auto w-full">
+            <div class="text-xl font-bold tracking-tighter text-black dark:text-white uppercase">BCD INVEST</div>
+            <div class="hidden md:flex items-center gap-10">
+                <a class="font-inter tracking-tight text-sm font-medium text-neutral-500 dark:text-neutral-400 hover:text-black dark:hover:text-white transition-colors"
+                    href="/whyus.html">Why Us</a>
+                <div class="relative nav-dropdown group">
+                    <button
+                        class="flex items-center gap-1 font-inter tracking-tight text-sm font-medium text-neutral-500 dark:text-neutral-400 hover:text-black dark:hover:text-white transition-colors">
+                        Our Services
+                        <span class="material-symbols-outlined text-sm">expand_more</span>
+                    </button>
+                    <div
+                        class="dropdown-menu hidden absolute top-full left-0 mt-2 w-48 bg-white dark:bg-neutral-900 shadow-xl rounded-lg border border-outline-variant/10 py-2 overflow-hidden opacity-0 -translate-y-2 transition-all duration-200 group-hover:block group-hover:opacity-100 group-hover:translate-y-0">
+                        <a class="block px-6 py-3 text-sm font-medium text-neutral-600 dark:text-neutral-300 hover:bg-surface-container-low dark:hover:bg-neutral-800 transition-colors"
+                            href="/pms.html">PMS</a>
+                        <a class="block px-6 py-3 text-sm font-medium text-neutral-600 dark:text-neutral-300 hover:bg-surface-container-low dark:hover:bg-neutral-800 transition-colors"
+                            href="/investmentadvisory.html">Investment Advisory</a>
+                    </div>
+                </div>
+                <a class="font-inter tracking-tight text-sm font-medium text-neutral-500 dark:text-neutral-400 hover:text-black dark:hover:text-white transition-colors"
+                    href="/fees.html">Fees</a>
+                <a class="font-inter tracking-tight text-sm font-medium text-neutral-500 dark:text-neutral-400 hover:text-black dark:hover:text-white transition-colors"
+                    href="/courses.html">Courses</a>
+                <a class="font-inter tracking-tight text-sm font-medium text-neutral-500 dark:text-neutral-400 hover:text-black dark:hover:text-white transition-colors"
+                    href="/resources.html">Resources</a>
+            </div>
+            <button
+                class="bg-gradient-to-br from-primary to-primary-container text-on-primary font-inter text-sm font-medium px-8 py-3 rounded-full hover:scale-[1.02] transition-transform duration-200 active:scale-95">
+                Get Started
+            </button>
+        </div>
+    </nav>
+    <main class="pt-24">
+        <!-- Hero Section -->
+        <section
+            class="relative min-h-[800px] flex items-center overflow-hidden bg-white px-8 md:px-16 max-w-[1440px] mx-auto">
+            <div class="w-full grid md:grid-cols-12 gap-16 items-center">
+                <div class="md:col-span-7 z-10">
+                    <span
+                        class="label-sm uppercase tracking-[0.2em] text-on-surface-variant font-semibold text-xs mb-6 block">The
+                        Sovereign Standard</span>
+                    <h1
+                        class="text-6xl md:text-[clamp(3.5rem,8vw,5.5rem)] font-black text-tension leading-[0.95] mb-10 text-primary">
+                        Bespoke Advisory <br />for the Discerning <br />Investor
+                    </h1>
+                    <p class="text-xl text-on-surface-variant max-w-lg mb-12 font-light leading-relaxed">
+                        Our advisory services provide the architectural blueprint for your financial future through
+                        proprietary market insights. Restraint in strategy, excellence in execution.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <button
+                            class="bg-primary text-on-primary px-10 py-5 rounded-full font-bold text-lg hover:scale-[1.02] transition-transform shadow-xl active:scale-95">
+                            Schedule a Consultation
+                        </button>
+                    </div>
+                </div>
+                <div class="hidden md:block md:col-span-5 relative">
+                    <div
+                        class="aspect-[4/5] rounded-xl overflow-hidden shadow-2xl relative grayscale hover:grayscale-0 transition-all duration-700">
+                        <img class="w-full h-full object-cover"
+                            data-alt="Sophisticated professional in a minimalist high-end office setting"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiwW2v86XKl-LPVMqZiySr04tevSW1rNQ3yk2LRbwz9tU1o_nXIBWskZ14L-um7wWBFihNoYYKuIiaOi1mEVfpmeUg4gf_-f4WTWwg6JZysg_FT0Nh5YhlAv44l600hmkCzI2zxjuFrzOiigOftu4YQ34fSOfHnI-9Y_kxgaMKEysl7H1E1hlLZ8BtkUyAYSkx6ZenyupgviskYuIvQ5-nQL73E1zTOCTRmNz8FqIaL2v9-E3qqM3komEX1dQLBUs2iMHBdYO73AzD" />
+                    </div>
+                    <div
+                        class="absolute -bottom-8 -left-8 bg-white p-8 rounded-xl shadow-[0_20px_40px_rgba(0,0,0,0.06)] border border-neutral-100">
+                        <div class="text-4xl font-black text-tension mb-1">2.4B+</div>
+                        <div class="text-[0.65rem] uppercase tracking-widest font-bold text-on-surface-variant">Assets
+                            Under Advisory</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Strategic Pillars -->
+        <section class="py-32 bg-surface-container-low">
+            <div class="max-w-[1440px] mx-auto px-8 md:px-16">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-24 gap-8">
+                    <div class="max-w-2xl">
+                        <h2 class="text-5xl font-black text-tension mb-6 tracking-tighter">Strategic Core Pillars</h2>
+                        <p class="text-on-surface-variant text-lg font-light">We move beyond generic portfolio
+                            management into the realm of financial architecture.</p>
+                    </div>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Card 1 -->
+                    <div
+                        class="group bg-surface-container p-12 rounded-xl hover:shadow-lg transition-all duration-500 border border-transparent hover:border-outline-variant/20">
+                        <div
+                            class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center mb-10">
+                            <span class="material-symbols-outlined text-3xl text-primary"
+                                data-icon="account_balance_wallet">account_balance_wallet</span>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 tracking-tight">Strategic Asset Allocation</h3>
+                        <p class="text-on-surface-variant leading-relaxed font-light">Proprietary modeling to align your
+                            risk appetite with generational wealth preservation goals.</p>
+                    </div>
+                    <!-- Card 2 -->
+                    <div
+                        class="group bg-white p-12 rounded-xl shadow-sm border border-outline-variant/10 hover:shadow-lg transition-all duration-500">
+                        <div
+                            class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center mb-10">
+                            <span class="material-symbols-outlined text-3xl text-primary"
+                                data-icon="rebase_edit">rebase_edit</span>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 tracking-tight">Tax-Efficient Planning</h3>
+                        <p class="text-on-surface-variant leading-relaxed font-light">Advanced structuring designed to
+                            mitigate friction and maximize the net velocity of your capital.</p>
+                    </div>
+                    <!-- Card 3 -->
+                    <div
+                        class="group bg-surface-container p-12 rounded-xl hover:shadow-lg transition-all duration-500 border border-transparent hover:border-outline-variant/20">
+                        <div
+                            class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center mb-10">
+                            <span class="material-symbols-outlined text-3xl text-primary"
+                                data-icon="shield_with_heart">shield_with_heart</span>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4 tracking-tight">Risk Mitigation</h3>
+                        <p class="text-on-surface-variant leading-relaxed font-light">Institutional-grade hedging
+                            strategies to protect your portfolio against systemic market volatility.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Methodology Section -->
+        <section class="py-32 bg-surface-container">
+            <div class="max-w-[1440px] mx-auto px-8 md:px-16">
+                <div class="grid md:grid-cols-2 gap-24 items-start">
+                    <div>
+                        <span
+                            class="label-sm uppercase tracking-[0.2em] text-on-surface-variant font-semibold text-xs mb-6 block">Methodology</span>
+                        <h2 class="text-5xl font-black text-tension mb-16 tracking-tighter">The Advisory Life Cycle</h2>
+                        <div class="space-y-16">
+                            <div class="flex gap-8 group">
+                                <div
+                                    class="text-4xl font-black text-outline-variant group-hover:text-primary transition-colors">
+                                    01</div>
+                                <div>
+                                    <h4 class="text-xl font-bold mb-3">Discovery</h4>
+                                    <p class="text-on-surface-variant font-light">A deep dive into your financial
+                                        history, objectives, and the legacy you wish to build.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-8 group">
+                                <div
+                                    class="text-4xl font-black text-outline-variant group-hover:text-primary transition-colors">
+                                    02</div>
+                                <div>
+                                    <h4 class="text-xl font-bold mb-3">Design</h4>
+                                    <p class="text-on-surface-variant font-light">The construction of a bespoke
+                                        strategy, balancing quantitative data with your qualitative needs.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-8 group">
+                                <div
+                                    class="text-4xl font-black text-outline-variant group-hover:text-primary transition-colors">
+                                    03</div>
+                                <div>
+                                    <h4 class="text-xl font-bold mb-3">Deployment</h4>
+                                    <p class="text-on-surface-variant font-light">Precise execution across global
+                                        markets, utilizing our network of Tier-1 custodians.</p>
+                                </div>
+                            </div>
+                            <div class="flex gap-8 group">
+                                <div
+                                    class="text-4xl font-black text-outline-variant group-hover:text-primary transition-colors">
+                                    04</div>
+                                <div>
+                                    <h4 class="text-xl font-bold mb-3">Oversight</h4>
+                                    <p class="text-on-surface-variant font-light">Continuous monitoring and
+                                        recalibration to ensure your plan remains resilient and relevant.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sticky top-40">
+                        <div class="bg-primary p-1 rounded-xl overflow-hidden shadow-2xl">
+                            <img class="w-full h-auto rounded-lg grayscale hover:grayscale-0 transition-all duration-1000"
+                                data-alt="Abstract financial data visualization on a high-end screen"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuABleN69BGSkaUOcU454zlIOa2K-ake4x_Dykpa4MVl86JzWt5hg__aJUbjBGI6Zkau-z0OSGvZGMwSuRP5R8rKEVNcDlZwkPhGqWH9W0Lp0DGroWWOczl071d9J-OeVXvQnEwXaYmtLPxZA5fxe-nzojJKYE1VTnwd1XJXsrrHJZGQQbVJeKuja9--KVObpxDODUpzgUyS0lVW3BuosztQHIH4p4VFfTfRg7yqQxltU_6q_68rGl_3yBmb3yjRy_P3ZyyXCgZ60mCb" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Proprietary Intellect -->
+        <section class="py-32 bg-white">
+            <div class="max-w-[1440px] mx-auto px-8 md:px-16">
+                <div
+                    class="bg-white rounded-xl p-8 md:p-20 shadow-[0_40px_100px_rgba(0,0,0,0.03)] border border-neutral-100">
+                    <div class="grid md:grid-cols-2 gap-16 items-center">
+                        <div>
+                            <h2 class="text-5xl font-black text-tension mb-8 tracking-tighter">Proprietary Intellect
+                            </h2>
+                            <p class="text-on-surface-variant text-lg mb-12 font-light leading-relaxed">
+                                Access our "BCD Terminal" — a proprietary data engine that distills millions of global
+                                data points into actionable intelligence for your portfolio.
+                            </p>
+                            <div class="space-y-8">
+                                <div class="flex items-center gap-5">
+                                    <span class="material-symbols-outlined text-primary text-2xl"
+                                        data-icon="analytics">analytics</span>
+                                    <span class="font-bold text-sm tracking-tight uppercase">Real-time Alpha Generation
+                                        Tracking</span>
+                                </div>
+                                <div class="flex items-center gap-5">
+                                    <span class="material-symbols-outlined text-primary text-2xl"
+                                        data-icon="monitoring">monitoring</span>
+                                    <span class="font-bold text-sm tracking-tight uppercase">Predictive Macro
+                                        Modeling</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-6">
+                            <div class="space-y-6 pt-12">
+                                <div class="bg-surface-container-low h-48 rounded-xl p-8 flex flex-col justify-end">
+                                    <div class="text-3xl font-black mb-1">0.1s</div>
+                                    <div
+                                        class="text-[0.65rem] uppercase tracking-widest font-bold text-on-surface-variant">
+                                        Latency</div>
+                                </div>
+                                <div class="bg-primary text-on-primary h-64 rounded-xl p-8 flex flex-col justify-end">
+                                    <div class="text-3xl font-black mb-1">98%</div>
+                                    <div class="text-[0.65rem] uppercase tracking-widest font-bold opacity-70">Accuracy
+                                        Rate</div>
+                                </div>
+                            </div>
+                            <div class="space-y-6">
+                                <div class="bg-surface-container-high h-64 rounded-xl p-8 flex flex-col justify-end">
+                                    <div class="text-3xl font-black mb-1">15k+</div>
+                                    <div
+                                        class="text-[0.65rem] uppercase tracking-widest font-bold text-on-surface-variant">
+                                        Daily Reports</div>
+                                </div>
+                                <div class="bg-surface-container-highest h-48 rounded-xl p-8 flex flex-col justify-end">
+                                    <div class="text-3xl font-black mb-1">24/7</div>
+                                    <div
+                                        class="text-[0.65rem] uppercase tracking-widest font-bold text-on-surface-variant">
+                                        Uptime</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- CTA Section -->
+        <section class="py-40 bg-primary text-on-primary overflow-hidden relative">
+            <div class="absolute inset-0 bg-gradient-to-br from-white/5 to-transparent"></div>
+            <div class="max-w-[1440px] mx-auto px-8 relative z-10 text-center">
+                <h2 class="text-6xl md:text-8xl font-black text-tension mb-16 tracking-tighter">Elevate Your Position
+                </h2>
+                <div class="flex flex-col md:flex-row gap-6 justify-center">
+                    <button
+                        class="bg-white text-black px-12 py-6 rounded-full font-bold text-lg hover:scale-105 transition-transform">
+                        Start Your Advisory Journey
+                    </button>
+                    <button
+                        class="border border-white/30 text-white px-12 py-6 rounded-full font-bold text-lg hover:bg-white/10 transition-colors">
+                        View Fees
+                    </button>
+                </div>
+                <p class="mt-16 text-white/40 text-sm tracking-widest uppercase font-bold">Limited Quarterly Openings
+                    for New Private Clients</p>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-neutral-50 w-full pt-24 pb-12 border-t border-transparent">
+        <div class="flex flex-col md:flex-row justify-between items-center px-8 md:px-24 max-w-[1440px] mx-auto gap-8">
+            <div class="text-lg font-black text-black uppercase tracking-tighter">BCD INVEST.</div>
+            <div class="flex flex-wrap justify-center gap-10">
+                <a class="font-inter text-[10px] tracking-[0.1em] uppercase font-medium text-neutral-400 hover:text-black transition-colors"
+                    href="#">Privacy Policy</a>
+                <a class="font-inter text-[10px] tracking-[0.1em] uppercase font-medium text-neutral-400 hover:text-black transition-colors"
+                    href="#">Terms of Service</a>
+                <a class="font-inter text-[10px] tracking-[0.1em] uppercase font-medium text-neutral-400 hover:text-black transition-colors"
+                    href="#">Disclaimer</a>
+                <a class="font-inter text-[10px] tracking-[0.1em] uppercase font-medium text-neutral-400 hover:text-black transition-colors"
+                    href="#">Contact Us</a>
+            </div>
+            <div class="font-inter text-[10px] tracking-[0.1em] uppercase font-medium text-neutral-400">
+                © 2024 BCD Invest. The Monochromatic Curator. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

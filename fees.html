@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>Pricing &amp; Fees | BCD Invest</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "secondary-fixed-dim": "#c8c6c5",
+            "on-primary-fixed-variant": "#474747",
+            "surface-bright": "#f9f9f9",
+            "outline-variant": "#cfc4c5",
+            "surface-container": "#eeeeee",
+            "tertiary-container": "#00201d",
+            "surface-tint": "#5e5e5e",
+            "on-tertiary-container": "#259389",
+            "on-surface": "#1a1c1c",
+            "on-error": "#ffffff",
+            "background": "#f9f9f9",
+            "tertiary-fixed-dim": "#74d7cc",
+            "on-tertiary-fixed-variant": "#00504a",
+            "on-tertiary-fixed": "#00201d",
+            "on-secondary-fixed-variant": "#474746",
+            "surface-dim": "#dadada",
+            "primary-container": "#1b1b1b",
+            "error-container": "#ffdad6",
+            "inverse-surface": "#2f3131",
+            "on-secondary-fixed": "#1c1b1b",
+            "outline": "#7e7576",
+            "inverse-on-surface": "#f1f1f1",
+            "secondary-container": "#e2dfde",
+            "secondary-fixed": "#e5e2e1",
+            "secondary": "#5f5e5e",
+            "tertiary-fixed": "#91f4e8",
+            "on-primary": "#ffffff",
+            "surface-container-low": "#f3f3f3",
+            "surface": "#f9f9f9",
+            "on-secondary": "#ffffff",
+            "on-surface-variant": "#4c4546",
+            "primary": "#000000",
+            "surface-container-highest": "#e2e2e2",
+            "primary-fixed": "#e2e2e2",
+            "on-background": "#1a1c1c",
+            "error": "#ba1a1a",
+            "tertiary": "#000000",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-high": "#e8e8e8",
+            "primary-fixed-dim": "#c6c6c6",
+            "on-secondary-container": "#636262",
+            "on-tertiary": "#ffffff",
+            "on-error-container": "#93000a",
+            "on-primary-fixed": "#1b1b1b",
+            "inverse-primary": "#c6c6c6",
+            "on-primary-container": "#848484",
+            "surface-variant": "#e2e2e2"
+          },
+          fontFamily: {
+            "headline": ["Inter"],
+            "body": ["Inter"],
+            "label": ["Inter"]
+          },
+          borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+
+    .nav-dropdown:hover .nav-dropdown-menu {
+      display: block;
+    }
+  </style>
+</head>
+
+<body class="bg-background text-on-surface antialiased">
+  <!-- TopNavBar -->
+  <nav
+        class="fixed top-0 w-full z-50 bg-white/80 dark:bg-black/80 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,0,0,0.04)] dark:shadow-none">
+        <div class="flex justify-between items-center px-16 py-6 max-w-[1440px] mx-auto w-full">
+            <div class="text-xl font-bold tracking-tighter text-black dark:text-white uppercase">BCD INVEST</div>
+            <div class="hidden md:flex items-center gap-10">
+                <a class="font-inter tracking-tight text-sm font-medium text-neutral-500 dark:text-neutral-400 hover:text-black dark:hover:text-white transition-colors"
+                    href="/whyus.html">Why Us</a>
+                <div class="relative nav-dropdown group">
+                    <button
+                        class="flex items-center gap-1 font-inter tracking-tight text-sm font-medium text-neutral-500 dark:text-neutral-400 hover:text-black dark:hover:text-white transition-colors">
+                        Our Services
+                        <span class="material-symbols-outlined text-sm">expand_more</span>
+                    </button>
+                    <div
+                        class="dropdown-menu hidden absolute top-full left-0 mt-2 w-48 bg-white dark:bg-neutral-900 shadow-xl rounded-lg border border-outline-variant/10 py-2 overflow-hidden opacity-0 -translate-y-2 transition-all duration-200 group-hover:block group-hover:opacity-100 group-hover:translate-y-0">
+                        <a class="block px-6 py-3 text-sm font-medium text-neutral-600 dark:text-neutral-300 hover:bg-surface-container-low dark:hover:bg-neutral-800 transition-colors"
+                            href="/pms.html">PMS</a>
+                        <a class="block px-6 py-3 text-sm font-medium text-neutral-600 dark:text-neutral-300 hover:bg-surface-container-low dark:hover:bg-neutral-800 transition-colors"
+                            href="/investmentadvisory.html">Investment Advisory</a>
+                    </div>
+                </div>
+                <a class="font-inter tracking-tight text-sm font-medium text-neutral-500 dark:text-neutral-400 hover:text-black dark:hover:text-white transition-colors"
+                    href="/fees.html">Fees</a>
+                <a class="font-inter tracking-tight text-sm font-medium text-neutral-500 dark:text-neutral-400 hover:text-black dark:hover:text-white transition-colors"
+                    href="/courses.html">Courses</a>
+                <a class="font-inter tracking-tight text-sm font-medium text-neutral-500 dark:text-neutral-400 hover:text-black dark:hover:text-white transition-colors"
+                    href="/resources.html">Resources</a>
+            </div>
+            <button
+                class="bg-gradient-to-br from-primary to-primary-container text-on-primary font-inter text-sm font-medium px-8 py-3 rounded-full hover:scale-[1.02] transition-transform duration-200 active:scale-95">
+                Get Started
+            </button>
+        </div>
+    </nav>
+  <main class="pt-32 pb-24">
+    <!-- Hero Section -->
+    <section class="max-w-[1440px] mx-auto px-16 mb-24">
+      <div class="flex flex-col md:flex-row items-end justify-between gap-12">
+        <div class="max-w-2xl">
+          <span
+            class="inline-block text-[10px] tracking-[0.2em] uppercase font-bold text-on-surface-variant mb-6">Pricing
+            Architecture</span>
+          <h1 class="text-6xl md:text-8xl font-black tracking-tighter leading-none mb-8">TRANSPARENT VALUE.</h1>
+          <p class="text-xl text-on-surface-variant leading-relaxed max-w-lg">We believe in fee structures as
+            sophisticated as our investment strategies. No hidden costs, just absolute clarity.</p>
+        </div>
+        <div
+          class="hidden md:block w-32 h-32 bg-surface-container-highest rounded-full flex items-center justify-center">
+          <span class="material-symbols-outlined text-4xl"
+            style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+        </div>
+      </div>
+    </section>
+    <!-- Pricing Cards -->
+    <section class="max-w-[1440px] mx-auto px-16 mb-32">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Basic Card -->
+        <div
+          class="bg-surface-container-lowest rounded-[2rem] p-12 flex flex-col h-full border border-transparent hover:border-black transition-all duration-300">
+          <div class="mb-12">
+            <span class="text-xs font-bold tracking-widest uppercase mb-4 block opacity-50">Foundation</span>
+            <h3 class="text-3xl font-bold mb-2">Basic</h3>
+            <div class="flex items-baseline gap-1 mt-6">
+              <span class="text-4xl font-black tracking-tight">0.45%</span>
+              <span class="text-on-surface-variant text-sm font-medium">/annually</span>
+            </div>
+          </div>
+          <ul class="space-y-6 mb-12 flex-grow">
+            <li class="flex items-center gap-3 text-sm font-medium">
+              <span class="material-symbols-outlined text-sm">check_circle</span>
+              Automated Rebalancing
+            </li>
+            <li class="flex items-center gap-3 text-sm font-medium">
+              <span class="material-symbols-outlined text-sm">check_circle</span>
+              Core ETF Portfolio
+            </li>
+            <li class="flex items-center gap-3 text-sm font-medium">
+              <span class="material-symbols-outlined text-sm">check_circle</span>
+              Dividend Reinvestment
+            </li>
+            <li class="flex items-center gap-3 text-sm font-medium text-on-surface-variant/40">
+              <span class="material-symbols-outlined text-sm">do_not_disturb_on</span>
+              Tax-Loss Harvesting
+            </li>
+          </ul>
+          <button
+            class="w-full py-4 rounded-full border border-outline font-bold uppercase text-[10px] tracking-widest hover:bg-black hover:text-white transition-all">Select
+            Basic</button>
+        </div>
+        <!-- Pro Card -->
+        <div
+          class="bg-black text-white rounded-[2rem] p-12 flex flex-col h-full shadow-[0_40px_80px_rgba(0,0,0,0.15)] relative overflow-hidden">
+          <div
+            class="absolute top-8 right-8 bg-white/10 px-4 py-1 rounded-full text-[10px] font-bold tracking-widest uppercase backdrop-blur-md">
+            Most Curated</div>
+          <div class="mb-12">
+            <span class="text-xs font-bold tracking-widest uppercase mb-4 block opacity-60">Enhanced</span>
+            <h3 class="text-3xl font-bold mb-2">Pro</h3>
+            <div class="flex items-baseline gap-1 mt-6">
+              <span class="text-4xl font-black tracking-tight">0.75%</span>
+              <span class="opacity-60 text-sm font-medium">/annually</span>
+            </div>
+          </div>
+          <ul class="space-y-6 mb-12 flex-grow">
+            <li class="flex items-center gap-3 text-sm font-medium">
+              <span class="material-symbols-outlined text-sm">check_circle</span>
+              Tax-Loss Harvesting
+            </li>
+            <li class="flex items-center gap-3 text-sm font-medium">
+              <span class="material-symbols-outlined text-sm">check_circle</span>
+              Custom Strategy Builder
+            </li>
+            <li class="flex items-center gap-3 text-sm font-medium">
+              <span class="material-symbols-outlined text-sm">check_circle</span>
+              Quarterly Review Calls
+            </li>
+            <li class="flex items-center gap-3 text-sm font-medium">
+              <span class="material-symbols-outlined text-sm">check_circle</span>
+              Sector-Specific Overweighting
+            </li>
+          </ul>
+          <button
+            class="w-full py-4 rounded-full bg-white text-black font-bold uppercase text-[10px] tracking-widest hover:scale-105 transition-all">Select
+            Pro</button>
+        </div>
+        <!-- Premium Card -->
+        <div
+          class="bg-surface-container-lowest rounded-[2rem] p-12 flex flex-col h-full border border-transparent hover:border-black transition-all duration-300">
+          <div class="mb-12">
+            <span class="text-xs font-bold tracking-widest uppercase mb-4 block opacity-50">Institutional</span>
+            <h3 class="text-3xl font-bold mb-2">Premium</h3>
+            <div class="flex items-baseline gap-1 mt-6">
+              <span class="text-4xl font-black tracking-tight">1.10%</span>
+              <span class="text-on-surface-variant text-sm font-medium">/annually</span>
+            </div>
+          </div>
+          <ul class="space-y-6 mb-12 flex-grow">
+            <li class="flex items-center gap-3 text-sm font-medium">
+              <span class="material-symbols-outlined text-sm">check_circle</span>
+              Direct Private Equity Access
+            </li>
+            <li class="flex items-center gap-3 text-sm font-medium">
+              <span class="material-symbols-outlined text-sm">check_circle</span>
+              Dedicated Wealth Manager
+            </li>
+            <li class="flex items-center gap-3 text-sm font-medium">
+              <span class="material-symbols-outlined text-sm">check_circle</span>
+              Concierge Family Office
+            </li>
+            <li class="flex items-center gap-3 text-sm font-medium">
+              <span class="material-symbols-outlined text-sm">check_circle</span>
+              Advanced Estate Planning
+            </li>
+          </ul>
+          <button
+            class="w-full py-4 rounded-full border border-outline font-bold uppercase text-[10px] tracking-widest hover:bg-black hover:text-white transition-all">Select
+            Premium</button>
+        </div>
+      </div>
+    </section>
+    <!-- Comparison Table Section -->
+    <section class="max-w-[1440px] mx-auto px-16 mb-32">
+      <h2 class="text-4xl font-black tracking-tighter mb-16">THE COMPARISON.</h2>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="border-b-2 border-black">
+              <th class="py-8 font-black uppercase tracking-widest text-[10px] w-1/4">Features</th>
+              <th class="py-8 font-black uppercase tracking-widest text-[10px] text-center">Basic</th>
+              <th class="py-8 font-black uppercase tracking-widest text-[10px] text-center">Pro</th>
+              <th class="py-8 font-black uppercase tracking-widest text-[10px] text-center">Premium</th>
+            </tr>
+          </thead>
+          <tbody class="text-sm">
+            <tr
+              class="border-b border-surface-container-highest group hover:bg-surface-container-low transition-colors">
+              <td class="py-6 font-semibold">Min. Investment</td>
+              <td class="py-6 text-center text-on-surface-variant">$5,000</td>
+              <td class="py-6 text-center text-on-surface-variant">$100,000</td>
+              <td class="py-6 text-center text-on-surface-variant">$1,000,000+</td>
+            </tr>
+            <tr
+              class="border-b border-surface-container-highest group hover:bg-surface-container-low transition-colors">
+              <td class="py-6 font-semibold">Management Fee</td>
+              <td class="py-6 text-center text-on-surface-variant">0.45%</td>
+              <td class="py-6 text-center text-on-surface-variant">0.75%</td>
+              <td class="py-6 text-center text-on-surface-variant">1.10%</td>
+            </tr>
+            <tr
+              class="border-b border-surface-container-highest group hover:bg-surface-container-low transition-colors">
+              <td class="py-6 font-semibold">Asset Classes</td>
+              <td class="py-6 text-center text-on-surface-variant">ETFs, Bonds</td>
+              <td class="py-6 text-center text-on-surface-variant">+ Custom Stocks</td>
+              <td class="py-6 text-center text-on-surface-variant">+ Alts &amp; Private</td>
+            </tr>
+            <tr
+              class="border-b border-surface-container-highest group hover:bg-surface-container-low transition-colors">
+              <td class="py-6 font-semibold">Support</td>
+              <td class="py-6 text-center text-on-surface-variant">Digital-only</td>
+              <td class="py-6 text-center text-on-surface-variant">Priority Chat</td>
+              <td class="py-6 text-center text-on-surface-variant">24/7 Personal</td>
+            </tr>
+            <tr
+              class="border-b border-surface-container-highest group hover:bg-surface-container-low transition-colors">
+              <td class="py-6 font-semibold">Global Tax Alpha</td>
+              <td class="py-6 text-center text-on-surface-variant">—</td>
+              <td class="py-6 text-center">
+                <span class="material-symbols-outlined text-black">check</span>
+              </td>
+              <td class="py-6 text-center">
+                <span class="material-symbols-outlined text-black">check</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <!-- FAQ Section -->
+    <section class="max-w-[1440px] mx-auto px-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-24">
+        <div>
+          <h2 class="text-4xl font-black tracking-tighter mb-8 leading-none">FREQUENTLY<br />ASKED.</h2>
+          <p class="text-on-surface-variant">Common queries regarding our fee structure and investment philosophy.</p>
+        </div>
+        <div class="space-y-4">
+          <div class="bg-surface-container-low rounded-2xl p-6">
+            <button class="flex justify-between items-center w-full text-left font-bold text-sm tracking-tight">
+              <span>Are there any hidden transaction costs?</span>
+              <span class="material-symbols-outlined">add</span>
+            </button>
+          </div>
+          <div class="bg-surface-container-low rounded-2xl p-6">
+            <button class="flex justify-between items-center w-full text-left font-bold text-sm tracking-tight">
+              <span>How is the management fee calculated?</span>
+              <span class="material-symbols-outlined">add</span>
+            </button>
+          </div>
+          <div class="bg-white border border-surface-container p-6 rounded-2xl">
+            <button class="flex justify-between items-center w-full text-left font-bold text-sm tracking-tight mb-4">
+              <span>Can I switch between plans at any time?</span>
+              <span class="material-symbols-outlined">remove</span>
+            </button>
+            <p class="text-xs text-on-surface-variant leading-relaxed">Yes. Plan migrations occur at the start of each
+              fiscal quarter. Our advisors will assist in re-balancing your portfolio to align with the new tier's
+              specific strategies and asset classes.</p>
+          </div>
+          <div class="bg-surface-container-low rounded-2xl p-6">
+            <button class="flex justify-between items-center w-full text-left font-bold text-sm tracking-tight">
+              <span>Is there a termination fee?</span>
+              <span class="material-symbols-outlined">add</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- Footer -->
+  <footer class="bg-neutral-50 dark:bg-neutral-900 w-full pt-24 pb-12">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-16 px-24 max-w-[1440px] mx-auto">
+      <div class="col-span-1 md:col-span-1">
+        <div class="text-lg font-black text-black dark:text-white mb-8">BCD Invest</div>
+        <p class="font-inter text-xs tracking-wide uppercase font-light text-neutral-500 max-w-xs leading-loose">
+          Curating portfolios for the discerning investor.
+        </p>
+      </div>
+      <div class="flex flex-col gap-4">
+        <h4 class="font-inter text-xs tracking-widest uppercase font-bold text-black dark:text-white mb-2">Navigation
+        </h4>
+        <a class="font-inter text-xs tracking-wide uppercase font-light text-neutral-500 dark:text-neutral-400 hover:text-black dark:hover:text-white transition-colors"
+          href="#">Investment Disclosures</a>
+        <a class="font-inter text-xs tracking-wide uppercase font-light text-neutral-500 dark:text-neutral-400 hover:text-black dark:hover:text-white transition-colors"
+          href="#">Privacy Policy</a>
+      </div>
+      <div class="flex flex-col gap-4">
+        <h4 class="font-inter text-xs tracking-widest uppercase font-bold text-black dark:text-white mb-2">Legal</h4>
+        <a class="font-inter text-xs tracking-wide uppercase font-light text-neutral-500 dark:text-neutral-400 hover:text-black dark:hover:text-white transition-colors"
+          href="#">Terms of Service</a>
+        <a class="font-inter text-xs tracking-wide uppercase font-light text-neutral-500 dark:text-neutral-400 hover:text-black dark:hover:text-white transition-colors"
+          href="#">Compliance</a>
+      </div>
+      <div class="flex flex-col gap-4">
+        <h4 class="font-inter text-xs tracking-widest uppercase font-bold text-black dark:text-white mb-2">Connect</h4>
+        <a class="font-inter text-xs tracking-wide uppercase font-light text-neutral-500 dark:text-neutral-400 hover:text-black dark:hover:text-white transition-colors"
+          href="#">Contact Us</a>
+        <a class="font-inter text-xs tracking-wide uppercase font-light text-neutral-500 dark:text-neutral-400 hover:text-black dark:hover:text-white transition-colors underline"
+          href="#">Advisory Login</a>
+      </div>
+    </div>
+    <div class="max-w-[1440px] mx-auto px-24 mt-24 border-t border-surface-container-highest pt-8">
+      <p class="font-inter text-[10px] tracking-widest uppercase font-light text-neutral-400">
+        © 2024 BCD Invest Curator Advisory. All rights reserved. Member FINRA/SIPC.
+      </p>
+    </div>
+  </footer>
+</body>
+
+</html>
